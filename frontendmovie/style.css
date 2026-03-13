@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #131720;
+    font-family: sans-serif;
+    color: white
+}
+
+.topnav{
+    overflow: hidden;
+    background-color: #131720;
+    padding: 10px;
+}
+
+.topnav a{
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+.topnav .search-container {
+    float: right;
+}
+
+form{
+    background-color: #151f30;
+    width: 300px;
+    height: 43px;
+    border-radius: 11px;
+    display: flex;
+    align-items: center;
+    /* RESPONSIVE: Form width adjusted for mobile */
+    max-width: 100%;
+}
+
+input{
+    all: unset;
+    font: 15px;
+    color: #fff;
+    height: 100%;
+    width: 100%;
+    padding: 6px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.thumbnail{
+    height: 350px;
+    width: 250px;
+    border-radius: 15px;
+}
+
+.column {
+    width: 25%;
+    padding: 10px;
+    flex: 0 0 25%;
+}
+
+.card{
+    width: 300px;
+    border-radius: 19px;
+    padding: 15px;
+    text-align: center;
+    background-color: #151f30;
+}
+
+/* Form Styles */
+.form-container {
+    padding: 20px;
+    max-width: 500px;
+}
+
+.review-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: transparent;
+    width: 100%;
+    height: auto;
+}
+
+.form-input {
+    background-color: #151f30;
+    border: 1px solid #2a3a5a;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 16px;
+    color: #fff;
+    width: 100%;
+    max-width: 400px;
+    transition: border-color 0.3s ease;
+}
+
+.form-input:focus {
+    outline: none;
+    border-color: #4a9eff;
+}
+
+.form-textarea {
+    background-color: #151f30;
+    border: 1px solid #2a3a5a;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 16px;
+    color: #fff;
+    width: 100%;
+    max-width: 400px;
+    height: 120px;
+    resize: vertical;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+.form-textarea:focus {
+    outline: none;
+    border-color: #4a9eff;
+}
+
+.submit-btn {
+    background-color: #4a9eff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: fit-content;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+    background-color: #3a8eef;
+    transform: translateY(-2px);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
